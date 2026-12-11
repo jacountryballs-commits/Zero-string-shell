@@ -1,0 +1,12 @@
+The code of zssh rules:
+1st
+ This is for bash script
+ don't this on zssh shell
+ or fish shell
+ is only for bash shell
+2nd
+ Is only for arch linux, arm and x86
+3rd
+ Ultiname rule
+ the source code is free
+End
