@@ -1,0 +1,15 @@
+Ready to use
+in :
+    Wsl 2
+    Arch
+    Manjaro
+    Arch & manjaro based distributions
+for :
+
+    Enterprises
+    Home computer
+    Developers
+    Old computers
+    Etc
+
+end

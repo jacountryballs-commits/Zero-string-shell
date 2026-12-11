@@ -1,0 +1,5 @@
+Gnu,s not unix
+license: GPL V3
+
+Free as in a freedom,
+Free as not in a beer
