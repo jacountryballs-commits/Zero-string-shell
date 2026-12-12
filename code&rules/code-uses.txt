@@ -1,6 +1,6 @@
 Ready to use
 in :
-    Wsl 2
+    Wsl
     Arch
     Manjaro
     Arch & manjaro based distributions
